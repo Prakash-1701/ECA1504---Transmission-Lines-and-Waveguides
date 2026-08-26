@@ -1,0 +1,81 @@
+
+2026 08 24 14:31:31 Ganesh NMMTL_2DLF
+
+File = D:/TWG/Exp 7 test case 1
+Number of Signal Lines  =   2
+Number of Ground Planes =   1
+Number of Ground Wires  =   0
+Coupling Length =   0.10000 meters
+Rise Time =    10.0000 picoseconds
+Contour (conductor) segments [cseg] = 20
+Ground Plane/Dielectric segments [dseg] = 20
+Conductivity RectCond2R1 = 1 siemens/meter
+Conductivity RectCond1R0 = 1 siemens/meter
+Note: minimum frequency for surface current assumptions is 26 MHz.
+Mutual and Self Electrostatic Induction:
+B(Active Signal , Passive Signal) Farads/Meter
+B( ::RectCond2R1 , ::RectCond2R1 )=  5.6353516e-011
+B( ::RectCond2R1 , ::RectCond1R0 )= -1.3731440e-012
+B( ::RectCond1R0 , ::RectCond2R1 )= -1.3731423e-012
+B( ::RectCond1R0 , ::RectCond1R0 )=  5.6353543e-011
+
+Mutual and Self Inductance:
+L(Active Signal , Passive Signal) Henrys/Meter
+L( ::RectCond2R1 , ::RectCond2R1 )=  1.9728513e-007
+L( ::RectCond2R1 , ::RectCond1R0 )=  4.8071676e-009
+L( ::RectCond1R0 , ::RectCond2R1 )=  4.8071613e-009
+L( ::RectCond1R0 , ::RectCond1R0 )=  1.9728506e-007
+
+Asymmetry Ratios:
+
+  Asymmetry ratio for inductance matrix:
+     0.000129% (max), 0.000129% (average)
+
+  Asymmetry ratio for electrostatic induction matrix:
+     0.000126% (max), 0.000126% (average).
+
+
+Characteristic Impedance (Ohms):
+For Signal Line ::RectCond2R1= 59.168
+For Signal Line ::RectCond1R0= 59.1679
+
+Characteristic Impedance Odd/Even (Ohms):
+  odd= 57.7434
+ even= 60.6277
+
+Effective Dielectric Constant:
+For Signal Line ::RectCond2R1= 1
+For Signal Line ::RectCond1R0= 1
+
+Propagation Velocity (meters/second):
+For Signal Line ::RectCond2R1=  2.9979251e+008
+For Signal Line ::RectCond1R0=  2.9979251e+008
+
+Propagation Velocity Odd/Even (meters/second):
+  odd= 3e+008
+ even= 3e+008
+
+Propagation Delay (seconds/meter):
+For Signal Line ::RectCond2R1=  3.3356404e-009
+For Signal Line ::RectCond1R0=  3.3356404e-009
+
+Propagation Delay Odd/Even (seconds/meter):
+  odd= 3.33333e-009
+ even= 3.33333e-009
+
+Rdc:
+Rdc(Active Signal , Passive Signal) Ohms/Meter
+Rdc( ::RectCond2R1 , ::RectCond2R1 )=  5.5555556e-002
+Rdc( ::RectCond2R1 , ::RectCond1R0 )=  0.0000000e+000
+Rdc( ::RectCond1R0 , ::RectCond2R1 )=  0.0000000e+000
+Rdc( ::RectCond1R0 , ::RectCond1R0 )=  5.5555556e-002
+
+Far-End (Forward) Cross Talk:
+FXT(Active Signal, Passive Signal)
+FXT( ::RectCond2R1 , ::RectCond1R0 )= 0.00000e+000 = infinite dB
+
+Near-End (Backward) Cross Talk:
+BXT(Active Signal, Passive Signal)
+BXT( ::RectCond2R1 , ::RectCond1R0 )= 1.21833e-002 =   -38.28471 dB
+
+NOTE: Cross talk results assume there are no reflections.
